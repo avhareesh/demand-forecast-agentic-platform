@@ -1,0 +1,6 @@
+﻿# src/requirements.txt
+azure-functions
+pandas
+numpy
+scikit-learn
+statsmodels
